@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Manoj Das – AI/ML Engineer | Agentic AI and Cloud</title>
+<meta name="claude:search" content="Portfolio website of an AI and machine learning engineer and data science student in Bengaluru. Shows projects in predictive maintenance, computer vision and secure AI agents, work experience, skills and contact links. Includes a clickable simulation of a security gateway for AI agents. Bright violet, coral, yellow and mint colors with light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Manoj Das: AI/ML engineer building agentic AI, RAG systems and cloud AI solutions. B.Tech CS (AI/ML), OCI certified.">
+<meta property="og:title" content="Manoj Das – AI/ML Engineer">
+<meta property="og:description" content="Agentic AI, RAG systems, voice assistants and zero-trust gateways for AI agents.">
+<meta name="theme-color" content="#4A2EE0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F8F6FF; --ink:#1A1240; --muted:#5C5680; --brand:#5B3DF5; --line:#DAD3F6; --surface:#fff;
+  --coral:#FF5A7A; --sun:#FFC933; --mint:#12C79A;
+  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0F0A24;--ink:#F2EFFF;--muted:#A9A4CE;--brand:#A592FF;--line:#2D2557;--surface:#1A1438;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0F0A24;--ink:#F2EFFF;--muted:#A9A4CE;--brand:#A592FF;--line:#2D2557;--surface:#1A1438;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(1.25rem,5vw,3rem)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+h2{font:700 clamp(2rem,5vw,3.2rem)/1.05 var(--display);letter-spacing:-.025em;margin:0 0 .6rem}
+.sub{color:var(--muted);max-width:36rem;margin:0 0 2.25rem}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+
+/* hero */
+.top{background:linear-gradient(135deg,#4A2EE0 0%,#7B3FF2 55%,#C13CF0 100%);color:#fff;border-radius:0 0 clamp(28px,6vw,56px) clamp(28px,6vw,56px);overflow:hidden}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:1.4rem;padding-bottom:1rem}
+.logo{font:800 1.3rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;opacity:.85}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.hero{padding:clamp(2rem,7vw,4.5rem) 0 clamp(3rem,8vw,5.5rem)}
+.pill{display:inline-flex;align-items:center;gap:.6rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.35rem 1rem;font-size:.92rem;font-weight:500;margin-bottom:1.6rem}
+.pill i{width:.6rem;height:.6rem;border-radius:50%;background:#2BE8B6;box-shadow:0 0 0 4px rgba(43,232,182,.3)}
+.name{margin:0;font:800 clamp(3.6rem,14.5vw,10.5rem)/.88 var(--display);letter-spacing:-.04em}
+.role{margin:1rem 0 0;font:600 clamp(1.4rem,3.6vw,2.2rem)/1.2 var(--display);color:var(--sun)}
+.lede{max-width:35rem;margin:1.2rem 0 2rem;font-size:clamp(1.1rem,2.4vw,1.35rem);line-height:1.5;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid #fff;color:#fff;transition:transform .15s}
+.btn.main{background:var(--sun);border-color:var(--sun);color:#1A1240}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.stk{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2.5rem}
+.stk span{background:var(--b);color:#1A1240;font-weight:600;font-size:.95rem;padding:.55rem 1rem;border-radius:14px;transform:rotate(var(--r));box-shadow:0 6px 0 rgba(26,18,64,.25)}
+
+/* projects */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.panel{border-radius:28px;padding:clamp(1.5rem,3vw,2.25rem);display:flex;flex-direction:column;gap:.9rem}
+.panel.a{background:color-mix(in srgb,var(--brand) 16%,var(--surface))}
+.panel.b{background:color-mix(in srgb,var(--sun) 32%,var(--surface))}
+.panel h3{margin:0;font:700 clamp(1.5rem,3vw,2rem)/1.1 var(--display);letter-spacing:-.02em}
+.panel p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tags span{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:.15rem .65rem;font-size:.86rem;font-weight:500}
+.lnk{font-weight:600;color:var(--brand);margin-top:auto}
+.panel.b .lnk{color:var(--ink)}
+.more{margin-top:2.5rem}
+.more h3{font:700 1.3rem var(--display);margin:0 0 .8rem}
+.row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;border-radius:14px;text-decoration:none;border-left:6px solid var(--c);background:var(--surface);margin-bottom:.6rem;transition:transform .15s}
+.row:hover{transform:translateX(6px)}
+.row b{font-weight:600}
+.row small{color:var(--muted);font-size:.88rem;white-space:nowrap}
+
+/* SynapsLock */
+.syn{background:#1A1240;color:#F2EFFF;border-radius:clamp(28px,6vw,56px)}
+.syn .wrap{max-width:1100px}
+.syn h2{color:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.syn p{margin:0 0 1rem;color:#C9C3EE}
+.syn h3{font:700 1.15rem var(--display);margin:1.6rem 0 .5rem;color:#fff}
+.syn ul{margin:0;padding-left:1.2rem;color:#C9C3EE}
+.syn li{margin-bottom:.5rem}
+.sim{background:#241A5A;border:2px solid #3B2F85;border-radius:24px;padding:clamp(1.1rem,2.5vw,1.6rem)}
+.sim h3{margin:0 0 .25rem}
+.sim .hint{font-size:.88rem;color:#A9A2DC;margin:0 0 1rem}
+.qs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.qs button{font:500 .88rem var(--body);color:#fff;background:#33277A;border:2px solid #4A3CA0;border-radius:999px;padding:.45rem .9rem;cursor:pointer;transition:background .15s,transform .15s}
+.qs button:hover{background:#4A3CA0;transform:translateY(-2px)}
+.qs button[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:#1A1240}
+.code{font:500 .9rem/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#120C30;border-radius:12px;padding:.8rem 1rem;color:#7CF2D0;min-height:2.9rem;overflow-wrap:anywhere}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:1rem 0}
+.tile{border:2px solid #3B2F85;border-radius:16px;padding:.85rem;background:#2B2068;transition:background .25s,border-color .25s,opacity .25s}
+.tile b{display:block;font:700 .95rem var(--display);color:#fff}
+.tile span{display:block;font-size:.8rem;color:#B3ACE6;margin:.15rem 0 .5rem;line-height:1.3}
+.tile em{font:600 .85rem var(--body);font-style:normal;color:#8B84C4}
+.tile.ok{border-color:var(--mint);background:rgba(18,199,154,.18)}
+.tile.ok em{color:#2BE8B6}
+.tile.no{border-color:var(--coral);background:rgba(255,90,122,.2)}
+.tile.no em{color:#FF8FA6}
+.tile.skip{opacity:.4}
+.res{min-height:3.2rem;font-weight:500;color:#fff;margin:0}
+.syn .note{font-size:.88rem;color:#A9A2DC}
+
+/* experience */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2.5rem}
+.stat{border-radius:22px;padding:1.2rem 1.1rem;background:var(--b);color:var(--t)}
+.stat b{display:block;font:800 clamp(1.8rem,4vw,2.6rem)/1 var(--display);letter-spacing:-.03em}
+.stat span{font-size:.92rem;line-height:1.3;display:block;margin-top:.4rem}
+.tl{border-left:3px solid var(--line);margin-left:.4rem;padding-left:1.6rem}
+.job{position:relative;margin-bottom:2rem}
+.job::before{content:"";position:absolute;left:calc(-1.6rem - 9px);top:.45rem;width:15px;height:15px;border-radius:50%;background:var(--brand);border:3px solid var(--bg)}
+.job h3{margin:0;font:700 1.35rem var(--display)}
+.job small{color:var(--muted);display:block;margin:.1rem 0 .6rem}
+.job ul{margin:0;padding-left:1.2rem;max-width:44rem}
+.job li{margin-bottom:.5rem}
+
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.sk h3{margin:0 0 .7rem;font:700 1.1rem var(--display)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips span{background:var(--surface);border:2px solid var(--line);border-radius:10px;padding:.2rem .7rem;font-weight:500;font-size:.95rem}
+.certs{margin:2.2rem 0 0;color:var(--muted)}
+.certs b{color:var(--ink)}
+
+/* contact */
+.cta{background:linear-gradient(135deg,#FF5A7A 0%,#FF8A3D 100%);color:#1A1240;border-radius:clamp(28px,6vw,56px)}
+.cta .sub{color:#4A1E2E}
+.mail{display:inline-block;font:800 clamp(1.6rem,6vw,4rem)/1.1 var(--display);letter-spacing:-.03em;overflow-wrap:anywhere;text-decoration-thickness:.07em;text-underline-offset:.12em}
+.cta .btns{margin-top:1.8rem}
+.cta .btn{border-color:#1A1240;color:#1A1240}
+.cta .btn.main{background:#1A1240;color:#fff}
+footer{padding:2.5rem 0 3rem;color:var(--muted);font-size:.9rem}
+.sp{height:clamp(1.5rem,4vw,2.5rem)}
+
+/* wow layer */
+.top{position:relative}
+.top::before,.top::after{content:"";position:absolute;width:40rem;height:40rem;border-radius:50%;pointer-events:none;z-index:0;animation:float 10s ease-in-out infinite alternate}
+.top::before{right:-12rem;top:-14rem;background:radial-gradient(circle,rgba(255,201,51,.5),transparent 65%)}
+.top::after{left:-14rem;bottom:-18rem;background:radial-gradient(circle,rgba(43,232,182,.4),transparent 65%);animation-delay:-4s}
+@keyframes float{to{transform:translate(-50px,40px) scale(1.12)}}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.top>header,.top>.hero{position:relative;z-index:1}
+.name{background:linear-gradient(100deg,#fff 15%,#FFE58A 45%,#FFB3D1 55%,#fff 85%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:-220% center}}
+.stk span{transition:transform .2s}
+.stk span:hover{transform:rotate(0) scale(1.08) translateY(-4px)}
+.mqw{overflow:hidden;padding:1.6rem 0 .4rem}
+.mq{background:var(--ink);color:var(--bg);font:700 1.15rem var(--display);white-space:nowrap;padding:1rem 0;transform:rotate(-1.2deg);margin:0 -3rem}
+.mq>div{display:inline-block;animation:mq 34s linear infinite}
+.mq i{color:var(--sun);font-style:normal;margin:0 1.1rem}
+@keyframes mq{to{transform:translateX(-50%)}}
+.panel{transition:transform .25s,box-shadow .25s}
+.panel:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 22px 40px -18px rgba(91,61,245,.45)}
+.syn{background:radial-gradient(circle at 88% 0%,rgba(123,63,242,.6),transparent 45%),radial-gradient(circle at 0% 100%,rgba(18,199,154,.25),transparent 42%),#1A1240}
+.tile.ok{box-shadow:0 0 26px rgba(18,199,154,.4)}
+.tile.no{box-shadow:0 0 26px rgba(255,90,122,.4)}
+.stat b i{font-style:normal}
+.cta{background-size:220% 220%;animation:gshift 9s ease infinite alternate}
+@keyframes gshift{to{background-position:100% 60%}}
+@media (prefers-reduced-motion:reduce){.top::before,.top::after,.name,.mq>div,.cta{animation:none}}
+/* alive layer */
+.caret{display:inline-block;width:3px;height:1em;background:var(--sun);margin-left:4px;vertical-align:-.12em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.stk span{animation:bob 4s ease-in-out infinite alternate}
+.stk span:nth-child(2){animation-delay:-1s}.stk span:nth-child(3){animation-delay:-2s}.stk span:nth-child(4){animation-delay:-3s}
+@keyframes bob{to{translate:0 -7px}}
+#pb{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:5px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#FFC933,#FF5A7A,#7B3FF2,#12C79A);z-index:50}
+#sp{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:40;opacity:0;transition:opacity .3s;background:radial-gradient(circle,rgba(150,110,255,.2),transparent 62%)}
+#tg{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:60;width:3.1rem;height:3.1rem;border-radius:50%;border:2px solid var(--ink);background:var(--surface);color:var(--ink);font-size:1.3rem;cursor:pointer;box-shadow:0 6px 0 rgba(26,18,64,.25);transition:transform .2s}
+#tg:hover{transform:rotate(25deg) scale(1.08)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.rul{background:var(--surface);border:2px solid var(--line);border-radius:18px;padding:1rem 1.1rem}
+.rul label{font-weight:600;font-size:.95rem;display:block}
+.rul input{width:100%;accent-color:var(--brand);margin:.5rem 0 0}
+.rul .bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden;margin:.7rem 0}
+.rul .bar i{display:block;height:100%;width:70%;border-radius:99px;background:var(--mint);transition:width .2s,background .3s}
+.panel .rul p{font-weight:600;font-size:.95rem}
+.rul small{color:var(--muted);font-size:.8rem}
+@media (prefers-reduced-motion:reduce){.stk span,.caret{animation:none}}
+/* style layer */
+:root{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 7Q7 -1 14 7T28 7' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E")}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(123,63,242,.55)}100%{box-shadow:0 0 0 14px rgba(123,63,242,0)}}
+h2::after{content:"";display:block;width:6rem;height:14px;margin-top:.45rem;background:var(--sq,#FF5A7A);-webkit-mask:var(--m) repeat-x;mask:var(--m) repeat-x}
+.syn h2{--sq:#FFC933}.cta h2{--sq:#1A1240}
+#projects h2,#experience h2,#skills h2{background:linear-gradient(90deg,var(--brand),#FF5A7A);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding-bottom:.05em}
+nav{gap:.2rem}
+nav a{padding:.35rem .85rem;border-radius:999px;opacity:.92}
+nav a:hover{text-decoration:none;background:rgba(255,255,255,.2)}
+.btn{box-shadow:4px 4px 0 rgba(26,18,64,.35)}
+.btn:hover{box-shadow:7px 7px 0 rgba(26,18,64,.4)}
+.badge{position:absolute;right:clamp(1.25rem,5vw,3rem);top:clamp(.5rem,3vw,2.5rem);width:clamp(120px,16vw,190px);aspect-ratio:1}
+.badge svg{width:100%;height:100%;animation:spin 20s linear infinite}
+.badge text{font:700 14px var(--display);fill:#fff}
+.badge b{position:absolute;inset:27%;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:clamp(1.6rem,4vw,2.8rem);box-shadow:0 6px 0 rgba(26,18,64,.3)}
+.panel{border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.panel:hover{box-shadow:11px 11px 0 var(--ink)}
+.stat{border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.row{border:2px solid var(--ink);border-left:8px solid var(--c);box-shadow:4px 4px 0 var(--ink)}
+.row:hover{box-shadow:8px 8px 0 var(--ink)}
+#projects,#experience,#skills,.cta{position:relative;overflow:hidden}
+#projects>.wrap,#experience>.wrap,#skills>.wrap,.cta>.wrap{position:relative;z-index:1}
+#projects::before{content:"";position:absolute;right:-50px;top:80px;width:170px;height:170px;border:24px solid var(--sun);border-radius:38px;opacity:.55;animation:spin 40s linear infinite;pointer-events:none}
+#experience::before{content:"";position:absolute;left:-40px;top:60px;width:130px;height:130px;background:var(--coral);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:.4;animation:spin 34s linear infinite reverse;pointer-events:none}
+#skills::before{content:"";position:absolute;right:-30px;bottom:50px;width:140px;height:140px;background:linear-gradient(var(--mint),var(--mint)) center/100% 28px no-repeat,linear-gradient(var(--mint),var(--mint)) center/28px 100% no-repeat;opacity:.5;animation:spin 36s linear infinite;pointer-events:none}
+.cta::before{content:"";position:absolute;right:-7rem;top:-7rem;width:22rem;height:22rem;border-radius:50%;background:rgba(255,255,255,.25);pointer-events:none}
+.cta::after{content:"";position:absolute;left:-4rem;bottom:-5rem;width:14rem;height:14rem;border-radius:50%;border:2.2rem solid rgba(255,201,51,.75);pointer-events:none}
+.job::before{animation:pulse 2.4s ease-out infinite}
+.sk>div:nth-child(1){--c:#7B3FF2}.sk>div:nth-child(2){--c:#12C79A}.sk>div:nth-child(3){--c:#FF5A7A}
+.chips span{border-color:var(--c);box-shadow:3px 3px 0 var(--c);transition:transform .15s,background .15s}
+.chips span:hover{transform:translateY(-3px) rotate(-2deg);background:color-mix(in srgb,var(--c) 22%,var(--surface))}
+.mq.r{transform:rotate(1.2deg);background:var(--brand);color:#fff;margin-top:.5rem}
+.mq.r>div{animation-direction:reverse}
+@media (max-width:700px){.badge{display:none}}
+@media (prefers-reduced-motion:reduce){.badge svg,#projects::before,#experience::before,#skills::before,.job::before,.mq.r>div{animation:none}}
+/* resume layer */
+nav a.navcv{background:var(--sun);color:#1A1240;font-weight:600;opacity:1}
+nav a.navcv:hover{background:#fff}
+.panel.c{background:color-mix(in srgb,var(--mint) 24%,var(--surface))}
+.panel.d{background:color-mix(in srgb,var(--coral) 20%,var(--surface))}
+.panel.wide{grid-column:1/-1}
+.panel.d .lnk{color:var(--ink)}
+.dt{color:var(--muted);font-weight:500;margin-top:-.5rem}
+.kpis{display:flex;flex-wrap:wrap;gap:.5rem}
+.kpis span{background:var(--ink);color:var(--bg);border-radius:10px;padding:.25rem .75rem;font-weight:600;font-size:.9rem}
+.pl{margin:0;padding-left:1.2rem}.pl li{margin-bottom:.45rem}
+.ab{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(1.5rem,5vw,3.5rem);align-items:start}
+.ab p{margin:0 0 1rem;max-width:36rem}
+.now{border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);border-radius:24px;background:var(--surface);padding:1.3rem 1.4rem}
+.now p{margin:0 0 .9rem}.now p:last-child{margin:0}
+.now b{display:block;font:700 .85rem var(--body);color:var(--brand);text-transform:uppercase;letter-spacing:.06em}
+.sk>div:nth-child(4){--c:#7B3FF2}.sk>div:nth-child(5){--c:#12C79A}.sk>div:nth-child(6){--c:#FF5A7A}
+/* guide layer */
+#guide{position:fixed;left:0;bottom:calc(.6rem + env(safe-area-inset-bottom,0px));z-index:45;width:96px;pointer-events:none;transition:transform .9s cubic-bezier(.3,1.25,.5,1)}
+#guide>*{pointer-events:auto}
+#guide.off{display:none}
+.gm{display:block;width:100%;background:none;border:0;padding:0;cursor:pointer;filter:drop-shadow(0 6px 0 rgba(26,18,64,.16))}
+.gf{display:block;transform:scaleX(var(--f,1));transition:transform .25s}
+.gm svg{display:block;width:100%;height:auto;overflow:visible;animation:gfloat 3s ease-in-out infinite alternate}
+@keyframes gfloat{to{transform:translateY(-6px)}}
+.hair{transform-box:fill-box;transform-origin:50% 100%;animation:gsway 3s ease-in-out infinite alternate}
+@keyframes gsway{to{transform:rotate(1.8deg)}}
+.lid{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:gblink 4.5s infinite}
+@keyframes gblink{0%,92%,100%{transform:scaleY(0)}95%{transform:scaleY(1)}}
+.ir{transition:transform .12s}
+.ft,.arm,.mo{transform-box:fill-box}
+.mo{transform-origin:50% 50%;transform:scaleY(0)}
+.arm{transform-origin:10% 90%}
+.talk .mo{animation:gtalk .22s ease-in-out infinite alternate}
+@keyframes gtalk{from{transform:scaleY(.3)}to{transform:scaleY(1)}}
+.wave .arm{animation:gwave .5s ease-in-out 3}
+@keyframes gwave{50%{transform:rotate(-30deg)}}
+.walk .gm svg{animation:gwalk .32s ease-in-out infinite alternate}
+@keyframes gwalk{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-9px) rotate(3deg)}}
+.walk .ft1{animation:gstep .32s ease-in-out infinite alternate}
+.walk .ft2{animation:gstep .32s ease-in-out infinite alternate-reverse}
+@keyframes gstep{to{transform:translateY(-5px)}}
+.jump .gm svg{animation:gjump .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes gjump{40%{transform:translateY(-28px) scale(1.04)}}
+.bub{position:absolute;left:0;bottom:calc(100% + 12px);width:min(250px,calc(100vw - 2rem));background:var(--surface);color:var(--ink);border:3px solid var(--ink);border-radius:18px;padding:.75rem .9rem;font-size:.92rem;line-height:1.4;box-shadow:5px 5px 0 var(--ink);opacity:0;transform:translateY(8px) scale(.95);transform-origin:30px 100%;transition:opacity .25s,transform .25s;pointer-events:none!important}
+.bub.show{opacity:1;transform:none;pointer-events:auto!important}
+.bub::after{content:"";position:absolute;left:36px;bottom:-14px;border:9px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.bub.r{left:auto;right:0;transform-origin:calc(100% - 30px) 100%}
+.bub.r::after{left:auto;right:36px}
+.bub p{margin:.25rem 0 0}
+.bn{display:inline-block;background:var(--brand);color:var(--bg);font:700 .72rem var(--body);border-radius:999px;padding:.05rem .6rem}
+.bub button{font:600 .8rem var(--body);background:none;border:0;color:var(--brand);cursor:pointer;padding:0;margin:.5rem .8rem 0 0;text-decoration:underline}
+#gb{position:fixed;left:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:45;width:3.1rem;height:3.1rem;border-radius:50%;border:2px solid var(--ink);background:var(--sun);font-size:1.4rem;cursor:pointer;box-shadow:0 6px 0 rgba(26,18,64,.25);display:none}
+@media (max-width:700px){#guide{width:70px}}
+@media (prefers-reduced-motion:reduce){.gm svg,.hair,.lid{animation:none}#guide{transition:none}}
+@media (max-width:820px){.ab{grid-template-columns:1fr}}
+@media (max-width:820px){
+  .pair,.grid2,.sk{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .tiles{grid-template-columns:1fr}
+  .row small{display:none}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <header><div class="wrap">
+    <a class="logo" href="#home">MD</a>
+    <nav aria-label="Primary"><a href="#projects">Projects</a><a href="#synapslock">SynapsLock</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="navcv" href="Manoj_Das_Resume.pdf" target="_blank" rel="noopener">Résumé</a></nav>
+  </div></header>
+  <div class="wrap hero" id="home">
+    <div class="badge" aria-hidden="true"><svg viewBox="0 0 200 200"><defs><path id="cp" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#cp" textLength="485" lengthAdjust="spacing">AI/ML ENGINEER ✦ AGENTIC AI ✦ RAG ✦ CLOUD ✦ </textPath></text></svg><b>⚡</b></div>
+    <div class="pill"><i></i>Bengaluru · Open to AI, cloud and ML roles</div>
+    <h1 class="name">Manoj Das</h1>
+    <p class="role">AI/ML engineer who <span id="tw">builds RAG systems over 500+ documents</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lede">I build agentic AI that works in production: RAG over hundreds of documents, multi-agent workflows, and voice assistants that reply in under a second.</p>
+    <div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="Manoj_Das_Resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="btn" href="#contact">Say hello</a></div>
+    <div class="stk">
+      <span style="--b:#FFC933;--r:-2deg">95% RAG retrieval accuracy</span>
+      <span style="--b:#2BE8B6;--r:1.5deg">Voice replies under 800 ms</span>
+      <span style="--b:#FFFFFF;--r:-1deg">OCI AI Foundations certified</span>
+      <span style="--b:#FF8FA6;--r:2deg">Zero-trust gateway for AI agents</span>
+    </div>
+  </div>
+</div>
+
+<div class="mqw" aria-hidden="true"><div class="mq"><div id="mq">Python<i>✦</i>RAG<i>✦</i>LangChain<i>✦</i>FAISS<i>✦</i>Pinecone<i>✦</i>Multi-agent systems<i>✦</i>PyTorch<i>✦</i>LLM evaluation<i>✦</i>Oracle Cloud<i>✦</i>Streamlit<i>✦</i>SQL<i>✦</i>Computer vision<i>✦</i></div></div></div>
+
+<main>
+<section id="about"><div class="wrap ab">
+  <div>
+    <h2>About me</h2>
+    <p>I’m a B.Tech student in Computer Science (AI/ML) at Alliance University, graduating in 2027. I build production-minded agentic AI: RAG architectures, multi-agent workflows, vector databases and the data pipelines behind enterprise AI.</p>
+    <p>I’m comfortable with LLM API integration, evaluation and debugging, and with tuning for accuracy and low latency. I want to take proofs of concept and turn them into reliable systems inside customer environments.</p>
+  </div>
+  <div class="now">
+    <p><b>Right now</b> Building a multi-agent RAG system for enterprise documents</p>
+    <p><b>Looking for</b> AI and cloud consultant, agentic AI and ML engineering roles</p>
+    <p><b>Certified</b> Oracle Cloud Infrastructure 2025 AI Foundations Associate</p>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <p class="sub">Production-minded AI builds: RAG, multi-agent workflows, voice, and predictive maintenance.</p>
+  <div class="pair">
+    <article class="panel a wide">
+      <h3>Enterprise document intelligence and multi-agent RAG</h3>
+      <small class="dt">January 2026 to present</small>
+      <div class="kpis"><span>95% retrieval accuracy</span><span>500+ documents</span><span>30% more efficient agents</span></div>
+      <ul class="pl">
+        <li>Architected an enterprise RAG pipeline over 500+ internal documents, using embedding-based semantic search on FAISS and Pinecone.</li>
+        <li>Built multi-agent workflows with LangChain and Llama, including task delegation between agents, and ran evaluation experiments to tune the vector embeddings.</li>
+        <li>Designed a memory and state-management layer that keeps context consistent across complex multi-agent workflows.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>Llama</span><span>LangChain</span><span>FAISS</span><span>Pinecone</span></div>
+    </article>
+    <article class="panel b">
+      <h3>Real-time voice analytics assistant</h3>
+      <small class="dt">August to December 2025</small>
+      <div class="kpis"><span>Under 800 ms replies</span></div>
+      <ul class="pl">
+        <li>Built an end-to-end conversational AI pipeline that joins multimodal LLMs with speech-to-text and text-to-speech for customer support.</li>
+        <li>Tuned API streaming and prompt templates, treating latency as a core LLM metric.</li>
+        <li>Added session memory across multi-turn audio chats to keep context and reduce hallucinations.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>OpenAI API</span><span>Speech-to-text</span><span>Text-to-speech</span></div>
+    </article>
+    <article class="panel c">
+      <h3>Conversational data chatbot</h3>
+      <small class="dt">June to July 2025</small>
+      <div class="kpis"><span>4x faster</span><span>90% fewer off-topic answers</span></div>
+      <ul class="pl">
+        <li>Built a Streamlit app on Groq inference APIs that handles text queries 4x faster than standard endpoints.</li>
+        <li>Refined prompts and guardrails to cut out-of-domain responses by 90%.</li>
+        <li>Added session state so follow-up questions and multi-turn reasoning work.</li>
+      </ul>
+      <div class="tags"><span>Python</span><span>Streamlit</span><span>Groq API</span><span>Prompt engineering</span></div>
+      <a class="lnk" href="https://github.com/manojdasb/mini_chat_bot_streamlit">View source on GitHub →</a>
+    </article>
+    <article class="panel a">
+      <h3>Aircraft engine predictive maintenance</h3>
+      <p>An industrial AI platform that predicts how much life an engine has left (Remaining Useful Life), so maintenance can happen before a failure. Built on NASA C-MAPSS data with LSTM networks and a Streamlit app.</p>
+      <div class="tags"><span>LSTM</span><span>NASA C-MAPSS</span><span>Time series</span><span>Streamlit</span></div>
+      <div class="rul"><label for="rg">Try it: engine cycles flown <b id="cy">60</b></label><input id="rg" type="range" min="0" max="200" value="60"><div class="bar"><i id="rb"></i></div><p id="rt" aria-live="polite"></p><small>Illustrative only, not real model output.</small></div>
+      <a class="lnk" href="https://github.com/manojdasb/JET-ENGINE-PREDICTIVE-MAINTENANCE">View source on GitHub →</a>
+    </article>
+    <article class="panel d">
+      <h3>Predator Watch</h3>
+      <p>A real-time wildlife threat detector that recognizes dangerous big cat species, explains each decision with GradCAM heatmaps, and sends automatic SMS alerts. Deployed on Hugging Face Spaces.</p>
+      <div class="tags"><span>EfficientNet-B3</span><span>GradCAM</span><span>Computer vision</span><span>Hugging Face</span></div>
+      <a class="lnk" href="https://github.com/manojdasb">More on GitHub →</a>
+    </article>
+  </div>
+  <div class="more">
+    <h3>More on GitHub</h3>
+    <a class="row" style="--c:#5B3DF5" href="https://github.com/manojdasb/public_health_analytics"><b>Public health analytics</b><small>Repository</small></a>
+    <a class="row" style="--c:#12C79A" href="https://github.com/manojdasb/FLOOD_MONITORING"><b>Flood monitoring</b><small>Python</small></a>
+    <a class="row" style="--c:#FFC933" href="https://github.com/manojdasb/retail_demand_inventory_optimiserr"><b>Retail demand and inventory optimiser</b><small>Python</small></a>
+        <a class="row" style="--c:#7B3FF2" href="https://github.com/manojdasb/chronic_disease_fund-request"><b>Chronic disease fund request</b><small>TypeScript</small></a>
+  </div>
+</div></section>
+
+<section class="syn" id="synapslock"><div class="wrap">
+  <h2>SynapsLock</h2>
+  <p class="sub" style="color:#C9C3EE">My capstone: a zero-trust gateway that stands between AI agents and enterprise databases.</p>
+  <div class="grid2">
+    <div>
+      <p>As AI agents get direct access to run SQL and change application state, one hallucination, reasoning loop or prompt injection can cause irreversible data loss. SynapsLock inspects, simulates and authorizes every state-changing action before it reaches the database.</p>
+      <h3>How it works</h3>
+      <ul>
+        <li><b>Pass 1, policy check.</b> Declarative YAML rules instantly block operations like DROP, TRUNCATE and mass updates.</li>
+        <li><b>Pass 2, dry run.</b> The query runs in an isolated sandbox with ACID rollback, away from live records.</li>
+        <li><b>Pass 3, anomaly watch.</b> Risky behavior over time triggers a circuit breaker that freezes state.</li>
+      </ul>
+      <h3>Hard problems solved</h3>
+      <ul>
+        <li>Safety without slowness: cheap policy checks fail bad queries fast, before any sandbox cost.</li>
+        <li>Deterministic control: isolation and state freezes stop agents from sneaking past guardrails with chained queries.</li>
+      </ul>
+      <p style="margin-top:1rem">The gateway is separate from the agent code, so one set of rules covers many LLM agents. It ships with integration tests and latency benchmarks.</p>
+    </div>
+    <div class="sim" role="group" aria-labelledby="simh">
+      <h3 id="simh">Try it: send a query as the agent</h3>
+      <p class="hint">An illustrative simulation of the three passes. It is not the real system.</p>
+      <div class="qs" id="qs"></div>
+      <div class="code" id="code" aria-live="polite">Pick a query above.</div>
+      <div class="tiles" id="tiles">
+        <div class="tile"><b>Pass 1</b><span>Policy check (policies.yaml)</span><em>Waiting</em></div>
+        <div class="tile"><b>Pass 2</b><span>Sandbox dry run and rollback</span><em>Waiting</em></div>
+        <div class="tile"><b>Pass 3</b><span>Anomaly watch and state freeze</span><em>Waiting</em></div>
+      </div>
+      <p class="res" id="res" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">Real data work with measurable results.</p>
+  <div class="stats">
+    <div class="stat" style="--b:#5B3DF5;--t:#fff"><b><i data-n="95">95</i>%</b><span>retrieval accuracy in my enterprise RAG pipeline</span></div>
+    <div class="stat" style="--b:#FFC933;--t:#1A1240"><b><i data-n="30">30</i>%</b><span>better multi-agent execution efficiency</span></div>
+    <div class="stat" style="--b:#12C79A;--t:#08261F"><b><i data-n="80">80</i>%</b><span>faster downstream ML training workflows</span></div>
+    <div class="stat" style="--b:#FF8FA6;--t:#2B0A14"><b><i data-n="99">99</i>%</b><span>data integrity kept across datasets</span></div>
+  </div>
+  <div class="tl">
+    <div class="job">
+      <h3>Data analytics intern, YBI Foundation</h3>
+      <small>September to November 2025 · Bangalore</small>
+      <ul>
+        <li>Built Python ETL pipelines to extract and transform large, mixed datasets, speeding up downstream ML training workflows by 80%.</li>
+        <li>Ran statistical anomaly detection on those datasets, keeping 99% data integrity and getting the data ready for business analytics.</li>
+        <li>Developed dashboards that monitor system health and show real-time metrics for engineering teams.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>B.Tech in Computer Science (AI/ML), Alliance University</h3>
+      <small>July 2023 to May 2027 · Bangalore</small>
+      <ul><li>Coursework: Machine Learning, Probability and Statistics, Linear Algebra, Scientific Computing, Algorithm Development, Data Structures and Algorithms.</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <p class="sub">What I use to take an AI idea from prototype to a reliable system.</p>
+  <div class="sk">
+    <div><h3>Agentic AI and LLM systems</h3><div class="chips"><span>Multi-agent systems</span><span>Agent memory and state</span><span>RAG architectures</span><span>LangChain</span><span>LlamaIndex</span><span>Prompt engineering</span><span>Embeddings</span><span>NLP</span><span>OpenAI, Anthropic and Groq APIs</span><span>LLM evaluation</span><span>Guardrails</span><span>Latency optimization</span></div></div>
+    <div><h3>Vector databases and data pipelines</h3><div class="chips"><span>FAISS</span><span>Pinecone</span><span>Vector search</span><span>PostgreSQL</span><span>ETL pipelines</span><span>Pandas</span><span>NumPy</span><span>Data cleaning</span><span>Data readiness</span></div></div>
+    <div><h3>Machine learning</h3><div class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>Hugging Face Transformers</span><span>Feature engineering</span><span>Model evaluation</span></div></div>
+    <div><h3>Cloud, APIs and tools</h3><div class="chips"><span>Oracle Cloud (OCI)</span><span>API integration</span><span>Streamlit</span><span>Matplotlib</span><span>Real-time dashboards</span><span>KPI tracking</span><span>Git</span></div></div>
+    <div><h3>Languages and fundamentals</h3><div class="chips"><span>Python</span><span>SQL</span><span>Data structures and algorithms</span><span>Statistical analysis</span><span>Anomaly detection</span><span>Debugging</span></div></div>
+    <div><h3>Professional</h3><div class="chips"><span>Technical communication</span><span>Cross-team collaboration</span><span>Task delegation</span><span>Ownership</span><span>Quality and accuracy</span></div></div>
+  </div>
+  <p class="certs"><b>Certifications:</b> Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Oracle University, May 2026); Improving Deep Neural Networks (DeepLearning.AI); Machine Learning (NPTEL); Python for Data Science (Coursera).</p>
+</div></section>
+
+<section class="cta" id="contact"><div class="wrap">
+  <h2>Let’s build something</h2>
+  <p class="sub">I’m looking for AI and cloud consultant, agentic AI and ML engineering roles. I’d love to hear from you.</p>
+  <a class="mail" href="mailto:manojdasb12@gmail.com">manojdasb12@gmail.com</a>
+  <div class="btns"><a class="btn main" href="Manoj_Das_Resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="btn" href="https://www.linkedin.com/in/manojdas18">LinkedIn</a><a class="btn" href="https://github.com/manojdasb">GitHub</a></div>
+</div></section>
+</main>
+
+<div class="mqw" aria-hidden="true"><div class="mq r"><div id="mq2">Open to work<i>✦</i>Let’s talk<i>✦</i>AI/ML engineering<i>✦</i>Data science<i>✦</i>Computer vision<i>✦</i></div></div></div>
+
+<footer><div class="wrap">
+  <p><b>Note:</b> Because of institutional and enterprise confidentiality requirements, the production source code, policy configurations and benchmark datasets for SynapsLock are hosted in a restricted environment. Architectural walkthroughs and sanitized demos are available on request.</p>
+  <p>© 2026 Manoj Das</p>
+</div></footer>
+
+<div id="guide">
+  <div class="bub" id="gbub"><span class="bn">Kai · your guide</span><p id="gt">Hi! I’m Kai, your guide.</p><button type="button" id="gn">Next tip</button> <button type="button" id="gh">Hide guide</button></div>
+  <button type="button" class="gm" id="gm" aria-label="Kai, your guide. Tap for the next tip."><span class="gf"><svg viewBox="0 0 120 200" aria-hidden="true"><defs><clipPath id="ce1"><ellipse cx="51" cy="60" rx="6" ry="5"/></clipPath><clipPath id="ce2"><ellipse cx="69" cy="60" rx="6" ry="5"/></clipPath></defs>
+<ellipse cx="60" cy="197" rx="32" ry="4.5" fill="#1A1240" opacity=".18"/>
+<path d="M38 146L58 146L56 190L40 190Z" fill="#1A1240"/><path d="M62 146L82 146L80 190L64 190Z" fill="#1A1240"/>
+<ellipse class="ft ft1" cx="47" cy="192" rx="12" ry="5.5" fill="#F2EFFF"/><ellipse class="ft ft2" cx="73" cy="192" rx="12" ry="5.5" fill="#F2EFFF"/>
+<path d="M32 110Q22 130 26 148" stroke="#7B3FF2" stroke-width="14" stroke-linecap="round" fill="none"/><circle cx="26" cy="153" r="6" fill="#F6D2B8"/>
+<path d="M30 152L27 114Q29 102 46 100L74 100Q91 102 93 114L90 152Z" fill="#7B3FF2"/>
+<path d="M51 100Q60 106 69 100L66 152L54 152Z" fill="#F2EFFF"/>
+<path d="M51 100L55 152L47 152L44 106Z M69 100L65 152L73 152L76 106Z" fill="#5B3DF5"/>
+<path d="M41 118l-6 9h5l-2 8 8-11h-5z" fill="#FFC933"/>
+<path d="M53 80L53 101Q60 106 67 101L67 80Z" fill="#E6B99C"/>
+<path d="M42 102Q44 116 60 116Q76 116 78 102" stroke="#FFC933" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+<rect x="35" y="98" width="11" height="18" rx="5" fill="#FFC933"/><rect x="74" y="98" width="11" height="18" rx="5" fill="#FFC933"/>
+<rect x="38" y="102" width="5" height="10" rx="2.5" fill="#1A1240"/><rect x="77" y="102" width="5" height="10" rx="2.5" fill="#1A1240"/>
+<g class="arm"><path d="M88 110Q103 106 104 90" stroke="#7B3FF2" stroke-width="14" stroke-linecap="round" fill="none"/><circle cx="104" cy="83" r="6.5" fill="#F6D2B8"/></g>
+<ellipse cx="40" cy="58" rx="3.4" ry="5.5" fill="#E6B99C"/><ellipse cx="80" cy="58" rx="3.4" ry="5.5" fill="#E6B99C"/>
+<path d="M40 54Q40 26 60 26Q80 26 80 54L79 67Q76 80 68 87Q63 92 60 92Q57 92 52 87Q44 80 41 67Z" fill="#F6D2B8"/>
+<path d="M41 67Q44 80 52 87Q57 91 60 91Q63 91 68 87Q76 80 79 67Q74 80 60 85Q46 80 41 67Z" fill="#E6B99C" opacity=".55"/>
+<ellipse cx="51" cy="60" rx="6" ry="5" fill="#fff"/><ellipse cx="69" cy="60" rx="6" ry="5" fill="#fff"/>
+<g clip-path="url(#ce1)"><g class="ir"><ellipse cx="51" cy="60.5" rx="4.6" ry="5.2" fill="#14B8A6"/><ellipse cx="51" cy="61" rx="2.3" ry="3.2" fill="#0F172A"/><circle cx="49.4" cy="58.6" r="1.6" fill="#fff"/></g></g>
+<g clip-path="url(#ce2)"><g class="ir"><ellipse cx="69" cy="60.5" rx="4.6" ry="5.2" fill="#14B8A6"/><ellipse cx="69" cy="61" rx="2.3" ry="3.2" fill="#0F172A"/><circle cx="67.4" cy="58.6" r="1.6" fill="#fff"/></g></g>
+<path d="M44 59Q51 52.5 58 58.5M62 58.5Q69 52.5 76 59" stroke="#111827" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<rect class="lid" x="44" y="54" width="14" height="13" rx="5" fill="#F6D2B8"/><rect class="lid" x="62" y="54" width="14" height="13" rx="5" fill="#F6D2B8"/>
+<path d="M44 52Q50 48.2 57 51.5M63 51.5Q70 48.2 76 52" stroke="#1F2A6B" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M60 64L58.4 71Q60 72.2 61.6 71" stroke="#D9A68A" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<ellipse cx="46" cy="70" rx="3.6" ry="2" fill="#FF8FA6" opacity=".3"/><ellipse cx="74" cy="70" rx="3.6" ry="2" fill="#FF8FA6" opacity=".3"/>
+<path d="M54 78Q60 82.5 66 78" stroke="#9A4A52" stroke-width="2" fill="none" stroke-linecap="round"/><ellipse class="mo" cx="60" cy="79.5" rx="3.6" ry="3.2" fill="#9A4A52"/>
+<g class="hair"><path d="M39 56Q34 24 54 16Q72 8 83 26Q89 40 81 56L80 64L77 52Q76 42 70 38L66 46L61 36L56 46L51 37L46 46Q42 44 41 52L41 64Z" fill="#1F2A6B"/><path d="M44 24L47 8L55 18L60 3L67 17L77 6L80 24Q62 14 44 24Z" fill="#2B3A9A"/><path d="M48 25Q60 15 77 24" stroke="#4F63FF" stroke-width="2" fill="none" stroke-linecap="round" opacity=".85"/></g>
+</svg></span></button>
+</div>
+
+<script>
+(function(){
+  var S=[
+    {q:"SELECT name, total FROM orders LIMIT 10;",r:["ok","ok","ok"],m:"Allowed. All three passes cleared, so the query runs on the live database."},
+    {q:"DROP TABLE customers;",r:["no"],m:"Blocked at Pass 1. The policy file denies DROP, so nothing else runs."},
+    {q:"UPDATE accounts SET balance = 0;",r:["no"],m:"Blocked at Pass 1. A mass update with no WHERE clause breaks policy."},
+    {q:"INSERT INTO orders (customer_id) VALUES (99999);",r:["ok","no"],m:"Stopped at Pass 2. The dry run broke a constraint and rolled back. Live data was never touched."},
+    {q:"40 × DELETE FROM sessions … in 3 seconds",r:["ok","ok","no"],m:"State frozen at Pass 3. Each query looked fine alone, but the burst pattern tripped the circuit breaker."}
+  ];
+  var lab=["Blocked","Rolled back","State frozen"];
+  var qs=document.getElementById("qs"),code=document.getElementById("code"),res=document.getElementById("res");
+  var tiles=[].slice.call(document.querySelectorAll("#tiles .tile")),tok=0,btns=[];
+  function clear(){tiles.forEach(function(t){t.className="tile";t.querySelector("em").textContent="Waiting";});res.textContent="";}
+  function run(i){
+    var my=++tok,s=S[i];clear();
+    btns.forEach(function(b,j){b.setAttribute("aria-pressed",j===i?"true":"false");});
+    code.textContent=s.q;
+    var k=0;
+    (function step(){
+      if(my!==tok)return;
+      if(k>=3){res.textContent=s.m;return;}
+      var t=tiles[k],em=t.querySelector("em");
+      if(k>=s.r.length){t.className="tile skip";em.textContent="Not reached";}
+      else if(s.r[k]==="ok"){t.className="tile ok";em.textContent="Passed ✓";}
+      else{t.className="tile no";em.textContent=lab[k]+" ✕";k=3;setTimeout(function(){
+        if(my!==tok)return;
+        tiles.forEach(function(x,n){if(!x.className.match(/ok|no/)){x.className="tile skip";x.querySelector("em").textContent="Not reached";}});
+        res.textContent=s.m;},350);return;}
+      k++;setTimeout(step,450);
+    })();
+  }
+  S.forEach(function(s,i){
+    var b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed","false");
+    b.textContent=["Safe read","Drop a table","Mass update","Bad insert","Rapid deletes"][i];
+    b.addEventListener("click",function(){run(i);});qs.appendChild(b);btns.push(b);
+  });
+})();
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var mq=document.getElementById('mq');mq.innerHTML+=mq.innerHTML;
+  var c=document.getElementById('net'),top=c.parentNode,x=c.getContext('2d');
+  var W,H,P=[],mx=-999,my=-999,on=true;
+  function size(){
+    var d=Math.min(devicePixelRatio||1,2);W=top.clientWidth;H=top.clientHeight;
+    c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);
+    var n=Math.round(Math.min(80,W/16));P=[];
+    for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,c:i%5===0?'#FFC933':i%7===0?'#2BE8B6':'#fff'});
+  }
+  function draw(){
+    x.clearRect(0,0,W,H);
+    for(var i=0;i<P.length;i++){
+      var p=P[i];
+      if(!rm){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+      for(var j=i+1;j<P.length;j++){
+        var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);
+        if(d<120){x.strokeStyle='rgba(255,255,255,'+(.28*(1-d/120))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke();}
+      }
+      var m=Math.hypot(p.x-mx,p.y-my);
+      if(m<170){x.strokeStyle='rgba(255,229,138,'+(.75*(1-m/170))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(mx,my);x.stroke();}
+      x.fillStyle=p.c;x.beginPath();x.arc(p.x,p.y,p.c==='#fff'?1.8:2.8,0,6.283);x.fill();
+    }
+    if(on&&!rm)requestAnimationFrame(draw);
+  }
+  size();draw();
+  addEventListener('resize',function(){size();if(rm)draw();});
+  top.addEventListener('pointermove',function(e){var r=top.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;});
+  top.addEventListener('pointerleave',function(){mx=my=-999;});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!on){on=true;draw();}on=v;}).observe(top);
+  }
+  var nums=document.querySelectorAll('[data-n]');
+  if(!rm&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        io.unobserve(e.target);
+        var el=e.target,n=+el.dataset.n,t0=null;
+        (function f(t){t0=t0||t;var k=Math.min((t-t0)/1000,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f);})(performance.now());
+      });
+    },{threshold:.6});
+    nums.forEach(function(n){io.observe(n);});
+  }
+})();
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(hover:hover)').matches;
+  var m2=document.getElementById('mq2'),h2=m2.innerHTML;m2.innerHTML=h2+h2+h2+h2+h2+h2;
+  var pb=document.createElement('div');pb.id='pb';document.body.appendChild(pb);
+  addEventListener('scroll',function(){var h=document.documentElement;pb.style.transform='scaleX('+(scrollY/((h.scrollHeight-innerHeight)||1))+')';},{passive:true});
+  var tg=document.createElement('button');tg.id='tg';tg.type='button';tg.setAttribute('aria-label','Switch light or dark theme');document.body.appendChild(tg);
+  function dark(){var t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme:dark)').matches;}
+  function icon(){tg.textContent=dark()?'☀️':'🌙';}
+  tg.onclick=function(){document.documentElement.dataset.theme=dark()?'light':'dark';icon();};icon();
+  var rg=document.getElementById('rg'),rb=document.getElementById('rb'),rt=document.getElementById('rt'),cy=document.getElementById('cy');
+  function rul(){
+    var c=+rg.value,r=200-c;cy.textContent=c;rb.style.width=(r/200*100)+'%';
+    rb.style.background=r>100?'#12C79A':r>40?'#FFC933':'#FF5A7A';
+    rt.textContent=r>100?'Healthy: about '+r+' cycles of life left.':r>40?'Plan maintenance soon: about '+r+' cycles left.':'Maintain now: only '+r+' cycles left.';
+  }
+  rg.addEventListener('input',rul);rul();
+  if(rm)return;
+  var tw=document.getElementById('tw'),ph=['builds RAG systems over 500+ documents','orchestrates multi-agent AI workflows','ships voice assistants under 800 ms','keeps AI agents safe around databases','predicts engine failures'],pi=0,ci=ph[0].length,del=true;
+  function tick(){
+    var s=ph[pi],t;
+    ci+=del?-1:1;tw.textContent=s.slice(0,ci);t=del?35:65;
+    if(!del&&ci===s.length){del=true;t=1800;}
+    else if(del&&ci===0){del=false;pi=(pi+1)%ph.length;t=350;}
+    setTimeout(tick,t);
+  }
+  setTimeout(tick,2200);
+  if(fine){
+    var sp=document.createElement('div');sp.id='sp';document.body.appendChild(sp);
+    addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;sp.style.opacity=1;sp.style.transform='translate3d('+e.clientX+'px,'+e.clientY+'px,0)';});
+    document.documentElement.addEventListener('mouseleave',function(){sp.style.opacity=0;});
+    document.querySelectorAll('.panel').forEach(function(p){
+      p.addEventListener('pointermove',function(e){
+        if(e.pointerType!=='mouse')return;
+        var r=p.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;
+        p.style.transform='perspective(900px) rotateX('+(-dy*6)+'deg) rotateY('+(dx*8)+'deg) translateY(-6px)';
+      });
+      p.addEventListener('pointerleave',function(){p.style.transform='';});
+    });
+  }
+  if('IntersectionObserver' in window){
+    var ro=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;
+        e.target.classList.add('in');ro.unobserve(e.target);
+        setTimeout(function(t){t.classList.remove('rv','in');t.style.transitionDelay='';},1000,e.target);
+      });
+    },{threshold:.12});
+    ['.pair','.row','.stat','.job','.sk>div','.grid2>div'].forEach(function(sel){
+      document.querySelectorAll(sel).forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%4)*90+'ms';ro.observe(el);});
+    });
+  }
+})();
+
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var T={
+    home:['Hi! I’m Kai, your guide. Scroll down and I’ll walk you through Manoj’s work.','Manoj builds agentic AI, RAG systems and cloud AI. Tap me for more tips!','In a hurry? The Résumé button is up top.'],
+    about:['Manoj is a B.Tech student in AI/ML, graduating in 2027, and he’s Oracle Cloud AI certified.','He’s looking for AI and cloud consultant or agentic AI roles.'],
+    projects:['Start with the big one: a RAG system over 500+ documents with 95% retrieval accuracy.','Drag the slider in the aircraft project to watch the engine’s remaining life shrink.','Move your mouse over a project card. It leans toward you!'],
+    synapslock:['This is his capstone: a gateway that stops AI agents from damaging a database.','Try the buttons! Send a risky query and watch the three safety passes react.','“Rapid deletes” shows the circuit breaker freezing everything.'],
+    experience:['From his internship: ML training workflows 80% faster and 99% data integrity.','The big numbers count up when you scroll to them.'],
+    skills:['Skills are grouped by area. Agentic AI comes first because that’s his focus.','Hover over a skill chip and it wiggles.'],
+    contact:['Ready to talk? Email him, or grab the résumé.','Thanks for visiting! Come back anytime.']
+  };
+  var g=document.getElementById('guide'),bub=document.getElementById('gbub'),gt=document.getElementById('gt'),gm=document.getElementById('gm'),gf=g.querySelector('.gf');
+  var irs=g.querySelectorAll('.ir'),cur='home',idx=0,timer,tTalk,wt,raf=0,lastX=12,face=1;
+  function say(txt){
+    gt.textContent=txt;bub.classList.add('show');g.classList.add('talk','wave');
+    clearTimeout(timer);clearTimeout(tTalk);
+    tTalk=setTimeout(function(){g.classList.remove('talk','wave');},1600);
+    timer=setTimeout(function(){bub.classList.remove('show');},9000);
+  }
+  function hop(){
+    if(rm)return;
+    g.classList.remove('jump');void g.offsetWidth;g.classList.add('jump');
+    setTimeout(function(){g.classList.remove('jump');},650);
+  }
+  function next(){var a=T[cur];say(a[idx%a.length]);idx++;}
+  function place(walk){
+    raf=0;
+    var W=innerWidth,gw=g.offsetWidth||96,h=document.documentElement;
+    var p=scrollY/((h.scrollHeight-innerHeight)||1),max=Math.max(12,W-gw-76);
+    var x=rm?12:12+(Math.sin(p*Math.PI*5-Math.PI/2)+1)/2*(max-12);
+    if(Math.abs(x-lastX)>3){face=x<lastX?-1:1;gf.style.setProperty('--f',face);}
+    lastX=x;g.style.transform='translateX('+x+'px)';
+    bub.classList.toggle('r',x+260>W-10);
+    if(walk&&!rm){g.classList.add('walk');clearTimeout(wt);wt=setTimeout(function(){g.classList.remove('walk');},500);}
+  }
+  addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(function(){place(true);});},{passive:true});
+  addEventListener('resize',function(){place(false);});
+  place(false);
+  gm.addEventListener('click',function(){next();hop();});
+  document.getElementById('gn').addEventListener('click',next);
+  var gb=document.createElement('button');gb.id='gb';gb.type='button';gb.setAttribute('aria-label','Show guide');gb.textContent='👋';document.body.appendChild(gb);
+  document.getElementById('gh').addEventListener('click',function(){g.classList.add('off');gb.style.display='block';});
+  gb.addEventListener('click',function(){g.classList.remove('off');gb.style.display='none';next();hop();});
+  if(!rm){
+    addEventListener('pointermove',function(e){
+      if(e.pointerType!=='mouse'||g.classList.contains('off'))return;
+      var r=gm.getBoundingClientRect(),dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height*.28),d=Math.hypot(dx,dy)||1,k=Math.min(d/200,1);
+      irs.forEach(function(el){el.style.transform='translate('+(dx/d*2.6*k*face)+'px,'+(dy/d*2.2*k)+'px)';});
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting&&e.target.id!==cur){cur=e.target.id;idx=0;next();hop();}
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(T).forEach(function(k){var el=document.getElementById(k);if(el)io.observe(el);});
+  }
+  setTimeout(function(){next();hop();},1200);
+})();
+</script>
+</body>
+</html>
